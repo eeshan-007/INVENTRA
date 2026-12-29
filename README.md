@@ -156,3 +156,22 @@ The objective of INVENTRA is to demonstrate how machine learning and data-driven
 **Eeshan Bhattacharya**
 
 GitHub: https://github.com/eeshan-007
+## Application Screenshots
+
+### 1. Dashboard
+![INVENTRA Dashboard](docs/screenshots/dashboard.jpeg)
+
+### 2. Inventory Management
+![Inventory Management](docs/screenshots/inventory_management.jpeg)
+
+### 3. Demand Forecast
+![Demand Forecast](docs/screenshots/demand_forecast.jpeg)
+
+### 4. Stock Alerts
+![Stock Alerts](docs/screenshots/stock_alerts.jpeg)
+
+### 5. Analytics
+![Analytics](docs/screenshots/analytics.jpeg)
+
+### 6. Settings
+![Settings](docs/screenshots/settings.jpeg)
